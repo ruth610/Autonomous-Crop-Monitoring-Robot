@@ -1,0 +1,10 @@
+/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_joystick/CMakeFiles/uninstall.dir
+/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_joystick/CMakeFiles/agribot_joystick_uninstall.dir
+/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_joystick/CMakeFiles/agribot_joystick.dir
+/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_joystick/CMakeFiles/test.dir
+/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_joystick/CMakeFiles/edit_cache.dir
+/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_joystick/CMakeFiles/rebuild_cache.dir
+/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_joystick/CMakeFiles/list_install_components.dir
+/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_joystick/CMakeFiles/install.dir
+/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_joystick/CMakeFiles/install/local.dir
+/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_joystick/CMakeFiles/install/strip.dir

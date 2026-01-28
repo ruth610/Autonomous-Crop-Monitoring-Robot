@@ -1,0 +1,2 @@
+source;share/agribot_control/environment/ament_prefix_path.sh
+source;share/agribot_control/environment/path.sh

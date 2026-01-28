@@ -1,0 +1,39 @@
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_description
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/launch/display.launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/meshes/ZED.stl
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/meshes/base_link.STL
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/meshes/left_back_u.STL
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/meshes/left_back_wheel.STL
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/meshes/left_fron_motor.STL
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/meshes/left_fron_wheel.STL
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/meshes/left_leg.STL
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/meshes/right_back_u.STL
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/meshes/right_back_wheel.STL
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/meshes/right_front_motor.STL
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/meshes/right_front_wheel.STL
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/meshes/right_leg.STL
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/urdf/AgriBot.URDF
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/urdf/AgriBot.xml
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/urdf/AgriBot1.xml
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/urdf/backup.xml
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/ament_index/resource_index/package_run_dependencies/agribot_description
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/ament_index/resource_index/parent_prefix_path/agribot_description
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/environment/path.sh
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/environment/path.dsv
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/local_setup.bash
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/local_setup.sh
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/local_setup.zsh
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/local_setup.dsv
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/package.dsv
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/ament_index/resource_index/packages/agribot_description
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/cmake/agribot_descriptionConfig.cmake
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/cmake/agribot_descriptionConfig-version.cmake
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description/share/agribot_description/package.xml

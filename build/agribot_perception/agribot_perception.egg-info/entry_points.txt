@@ -1,0 +1,4 @@
+[console_scripts]
+crop_monitor_node = agribot_perception.crop_monitor_node:main
+vision_navigator_node = agribot_perception.vision_navigator_node:main
+

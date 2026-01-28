@@ -1,0 +1,137 @@
+[0.000000] (-) TimerEvent: {}
+[0.004428] (-) JobUnselected: {'identifier': 'agribot_control'}
+[0.004670] (-) JobUnselected: {'identifier': 'agribot_description'}
+[0.004869] (-) JobUnselected: {'identifier': 'agribot_gazebo'}
+[0.005111] (-) JobUnselected: {'identifier': 'agribot_joystick'}
+[0.005284] (-) JobUnselected: {'identifier': 'agribot_launch'}
+[0.005443] (agribot_perception) JobQueued: {'identifier': 'agribot_perception', 'dependencies': OrderedDict()}
+[0.010650] (agribot_perception) JobStarted: {'identifier': 'agribot_perception'}
+[0.102026] (-) TimerEvent: {}
+[0.203485] (-) TimerEvent: {}
+[0.310199] (-) TimerEvent: {}
+[0.415593] (-) TimerEvent: {}
+[0.522252] (-) TimerEvent: {}
+[0.630338] (-) TimerEvent: {}
+[0.733151] (-) TimerEvent: {}
+[0.838465] (-) TimerEvent: {}
+[0.945243] (-) TimerEvent: {}
+[1.050058] (-) TimerEvent: {}
+[1.153913] (-) TimerEvent: {}
+[1.258335] (-) TimerEvent: {}
+[1.360703] (-) TimerEvent: {}
+[1.468262] (-) TimerEvent: {}
+[1.570347] (-) TimerEvent: {}
+[1.672512] (-) TimerEvent: {}
+[1.786362] (-) TimerEvent: {}
+[1.890031] (-) TimerEvent: {}
+[1.992725] (-) TimerEvent: {}
+[2.099511] (-) TimerEvent: {}
+[2.204183] (-) TimerEvent: {}
+[2.310003] (-) TimerEvent: {}
+[2.422843] (-) TimerEvent: {}
+[2.531544] (-) TimerEvent: {}
+[2.638714] (-) TimerEvent: {}
+[2.744259] (-) TimerEvent: {}
+[2.846599] (-) TimerEvent: {}
+[2.951084] (-) TimerEvent: {}
+[3.052082] (-) TimerEvent: {}
+[3.152678] (-) TimerEvent: {}
+[3.258535] (-) TimerEvent: {}
+[3.360762] (-) TimerEvent: {}
+[3.465504] (-) TimerEvent: {}
+[3.573434] (-) TimerEvent: {}
+[3.676902] (-) TimerEvent: {}
+[3.782658] (-) TimerEvent: {}
+[3.885403] (-) TimerEvent: {}
+[3.986896] (-) TimerEvent: {}
+[4.089334] (-) TimerEvent: {}
+[4.190062] (-) TimerEvent: {}
+[4.294962] (-) TimerEvent: {}
+[4.402959] (-) TimerEvent: {}
+[4.510678] (-) TimerEvent: {}
+[4.612450] (-) TimerEvent: {}
+[4.720377] (-) TimerEvent: {}
+[4.823592] (-) TimerEvent: {}
+[4.924266] (-) TimerEvent: {}
+[5.028058] (-) TimerEvent: {}
+[5.131578] (-) TimerEvent: {}
+[5.232223] (-) TimerEvent: {}
+[5.334202] (-) TimerEvent: {}
+[5.437750] (-) TimerEvent: {}
+[5.541237] (-) TimerEvent: {}
+[5.645739] (-) TimerEvent: {}
+[5.749877] (-) TimerEvent: {}
+[5.851212] (-) TimerEvent: {}
+[5.954043] (-) TimerEvent: {}
+[6.056059] (-) TimerEvent: {}
+[6.157836] (-) TimerEvent: {}
+[6.258512] (-) TimerEvent: {}
+[6.363105] (-) TimerEvent: {}
+[6.387134] (agribot_perception) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception/build', '--no-deps', 'symlink_data'], 'cwd': '/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'rutha', 'LC_TIME': 'am_ET', 'FONTCONFIG_PATH': '/etc/fonts', 'GIO_MODULE_DIR': '/home/rutha/snap/code/common/.cache/gio-modules', 'ROS_PACKAGE_PATH': '/home/rutha/ros2_ws/install/action_tutorials_interfaces/share', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/snap/code/219/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'GTK_EXE_PREFIX_VSCODE_SNAP_ORIG': '', 'GDK_BACKEND_VSCODE_SNAP_ORIG': '', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/rutha/ros2_ws/install/tutorial_interfaces/lib:/home/rutha/ros2_ws/install/more_interfaces/lib:/home/rutha/ros2_ws/install/action_tutorials_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/rutha', 'CHROME_DESKTOP': 'code.desktop', 'LOCPATH_VSCODE_SNAP_ORIG': '', 'TERM_PROGRAM_VERSION': '1.108.1', 'DESKTOP_SESSION': 'ubuntu', 'GTK_PATH': '/snap/code/219/usr/lib/x86_64-linux-gnu/gtk-3.0', 'NVM_BIN': '/home/rutha/.nvm/versions/node/v25.2.1/bin', 'NVM_INC': '/home/rutha/.nvm/versions/node/v25.2.1/include/node', 'XDG_DATA_HOME_VSCODE_SNAP_ORIG': '', 'GTK_IM_MODULE_FILE': '/home/rutha/snap/code/common/.cache/immodules/immodules.cache', 'GIO_LAUNCHED_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG': '', 'VSCODE_GIT_ASKPASS_MAIN': '/snap/code/219/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'PS1': '\\[\\e[1;32m\\]\\u@\\h \\[\\e[38;5;117m\\]\\w\\[\\e[0m\\]\\[\\033[33m\\]$(parse_git_branch)\\[\\033[00m\\] ->', 'LC_MONETARY': 'am_ET', 'VSCODE_GIT_ASKPASS_NODE': '/snap/code/219/usr/share/code/code', 'MANAGERPID': '2451', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'SYSTEMD_EXEC_PID': '2634', 'BUNDLED_DEBUGPY_PATH': '/home/rutha/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PREVENT_SHELL_HISTORY': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '3264', 'NVM_DIR': '/home/rutha/.nvm', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/rutha/Projects/class_projects/robotics_final/agribot/install:/home/rutha/ros2_ws/install:/home/rutha/ros2_ws/src/install:/home/rutha/ros2_ws/task/catkin_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'rutha', 'JOURNAL_STREAM': '8:17866', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'PKG_CONFIG_PATH': '/home/rutha/ros2_ws/install/action_tutorials_interfaces/lib/x86_64-linux-gnu/pkgconfig:/home/rutha/ros2_ws/install/action_tutorials_interfaces/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'XDG_DATA_DIRS_VSCODE_SNAP_ORIG': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'USERNAME': 'rutha', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '1', 'PATH': '/home/rutha/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/rutha/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/home/rutha/.local/bin:/opt/ros/humble/bin:/home/rutha/.nvm/versions/node/v25.2.1/bin:/home/rutha/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/rutha/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts', 'SESSION_MANAGER': 'local/Linux:@/tmp/.ICE-unix/2600,unix/Linux:/tmp/.ICE-unix/2600', 'GTK_EXE_PREFIX': '/snap/code/219/usr', 'INVOCATION_ID': '45de938eaea14282865c25e995ad856f', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'am_ET', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LOCPATH': '/snap/code/219/usr/lib/locale', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/rutha/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-a29fa1ba4823b79f.txt', 'VSCODE_INJECTION': '1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'PYTHONSTARTUP': '/home/rutha/.config/Code/User/workspaceStorage/8a8b3b4cc02a282c3273496beae112b5/ms-python.python/pythonrc.py', 'LC_TELEPHONE': 'am_ET', 'GIO_MODULE_DIR_VSCODE_SNAP_ORIG': '', 'XDG_DATA_HOME': '/home/rutha/snap/code/219/.local/share', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.0G6QJ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-d406660b2f.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/rutha/snap/code/219/.local/share/glib-2.0/schemas', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception:/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch:/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_joystick:/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_gazebo:/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description:/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_control:/home/rutha/ros2_ws/install/urdf_learning:/home/rutha/ros2_ws/install/py_pubsub:/home/rutha/ros2_ws/install/tutorial_interfaces:/home/rutha/ros2_ws/install/sync_async_node_example_cpp:/home/rutha/ros2_ws/install/robot_perception_pkg:/home/rutha/ros2_ws/install/python_parameters:/home/rutha/ros2_ws/install/py_srvcli:/home/rutha/ros2_ws/install/py_intermediate:/home/rutha/ros2_ws/install/my_package:/home/rutha/ros2_ws/install/my_intermediate_pkg:/home/rutha/ros2_ws/install/my_first_pkg:/home/rutha/ros2_ws/install/more_interfaces:/home/rutha/ros2_ws/install/learning_tf2_py:/home/rutha/ros2_ws/install/learning_tf2_cpp:/home/rutha/ros2_ws/install/bag_recorder_nodes_py:/home/rutha/ros2_ws/src/install/robot_perception_pkg:/home/rutha/ros2_ws/src/install/bag_recorder_nodes_py:/home/rutha/ros2_ws/task/catkin_ws/install/robot_perception_pkg:/opt/ros/humble', 'VSCODE_STABLE': '1', 'SHELL': '/bin/bash', 'LC_NAME': 'am_ET', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GTK_PATH_VSCODE_SNAP_ORIG': '', 'FONTCONFIG_FILE': '/etc/fonts/fonts.conf', 'GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG': '', 'LC_MEASUREMENT': 'am_ET', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'am_ET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'VSCODE_NONCE': 'a7891f5b-c614-4b6d-8f1c-17d48306c2b9', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/home/rutha/snap/code/219/.local/share:/home/rutha/snap/code/219:/snap/code/219/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/lib/python3.10/site-packages:/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception:/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/lib/python3.10/site-packages:/home/rutha/ros2_ws/install/py_pubsub/lib/python3.10/site-packages:/home/rutha/ros2_ws/install/tutorial_interfaces/local/lib/python3.10/dist-packages:/home/rutha/ros2_ws/install/robot_perception_pkg/lib/python3.10/site-packages:/home/rutha/ros2_ws/install/python_parameters/lib/python3.10/site-packages:/home/rutha/ros2_ws/install/py_srvcli/lib/python3.10/site-packages:/home/rutha/ros2_ws/install/py_intermediate/lib/python3.10/site-packages:/home/rutha/ros2_ws/install/my_package/lib/python3.10/site-packages:/home/rutha/ros2_ws/install/my_intermediate_pkg/lib/python3.10/site-packages:/home/rutha/ros2_ws/install/my_first_pkg/lib/python3.10/site-packages:/home/rutha/ros2_ws/install/more_interfaces/local/lib/python3.10/dist-packages:/home/rutha/ros2_ws/install/learning_tf2_py/lib/python3.10/site-packages:/home/rutha/ros2_ws/install/bag_recorder_nodes_py/lib/python3.10/site-packages:/home/rutha/ros2_ws/install/action_tutorials_interfaces/local/lib/python3.10/dist-packages:/home/rutha/ros2_ws/src/install/robot_perception_pkg/lib/python3.10/site-packages:/home/rutha/ros2_ws/src/install/bag_recorder_nodes_py/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'am_ET', 'LC_PAPER': 'am_ET', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch:/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_joystick:/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_gazebo:/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_description:/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_control:/home/rutha/ros2_ws/install/urdf_learning:/home/rutha/ros2_ws/install/tutorial_interfaces:/home/rutha/ros2_ws/install/sync_async_node_example_cpp:/home/rutha/ros2_ws/install/more_interfaces:/home/rutha/ros2_ws/install/learning_tf2_cpp:/home/rutha/ros2_ws/install/action_tutorials_interfaces:/home/rutha/ros2_ws/task/catkin_ws/install/robot_perception_pkg'}, 'shell': False}
+[6.463317] (-) TimerEvent: {}
+[6.565379] (-) TimerEvent: {}
+[6.671035] (-) TimerEvent: {}
+[6.777007] (-) TimerEvent: {}
+[6.882013] (-) TimerEvent: {}
+[6.983020] (-) TimerEvent: {}
+[7.085541] (-) TimerEvent: {}
+[7.191127] (-) TimerEvent: {}
+[7.297090] (-) TimerEvent: {}
+[7.400127] (-) TimerEvent: {}
+[7.506216] (-) TimerEvent: {}
+[7.613845] (-) TimerEvent: {}
+[7.719629] (-) TimerEvent: {}
+[7.822716] (-) TimerEvent: {}
+[7.925929] (-) TimerEvent: {}
+[8.029558] (-) TimerEvent: {}
+[8.132979] (-) TimerEvent: {}
+[8.241946] (-) TimerEvent: {}
+[8.348918] (-) TimerEvent: {}
+[8.454396] (-) TimerEvent: {}
+[8.562303] (-) TimerEvent: {}
+[8.666149] (-) TimerEvent: {}
+[8.773908] (-) TimerEvent: {}
+[8.815897] (agribot_perception) StdoutLine: {'line': b'running develop\n'}
+[8.877892] (-) TimerEvent: {}
+[8.983324] (-) TimerEvent: {}
+[9.090635] (-) TimerEvent: {}
+[9.197121] (-) TimerEvent: {}
+[9.299897] (-) TimerEvent: {}
+[9.401056] (-) TimerEvent: {}
+[9.502341] (-) TimerEvent: {}
+[9.605084] (-) TimerEvent: {}
+[9.709431] (-) TimerEvent: {}
+[9.815242] (-) TimerEvent: {}
+[9.915628] (-) TimerEvent: {}
+[10.017938] (-) TimerEvent: {}
+[10.121733] (-) TimerEvent: {}
+[10.228036] (-) TimerEvent: {}
+[10.329248] (-) TimerEvent: {}
+[10.436493] (-) TimerEvent: {}
+[10.539998] (-) TimerEvent: {}
+[10.646919] (-) TimerEvent: {}
+[10.753040] (-) TimerEvent: {}
+[10.853824] (-) TimerEvent: {}
+[10.918531] (agribot_perception) StdoutLine: {'line': b'running egg_info\n'}
+[10.921741] (agribot_perception) StdoutLine: {'line': b'writing agribot_perception.egg-info/PKG-INFO\n'}
+[10.936736] (agribot_perception) StdoutLine: {'line': b'writing dependency_links to agribot_perception.egg-info/dependency_links.txt\n'}
+[10.937208] (agribot_perception) StdoutLine: {'line': b'writing entry points to agribot_perception.egg-info/entry_points.txt\n'}
+[10.937373] (agribot_perception) StdoutLine: {'line': b'writing requirements to agribot_perception.egg-info/requires.txt\n'}
+[10.937508] (agribot_perception) StdoutLine: {'line': b'writing top-level names to agribot_perception.egg-info/top_level.txt\n'}
+[10.937657] (agribot_perception) StdoutLine: {'line': b"reading manifest file 'agribot_perception.egg-info/SOURCES.txt'\n"}
+[10.941926] (agribot_perception) StdoutLine: {'line': b"writing manifest file 'agribot_perception.egg-info/SOURCES.txt'\n"}
+[10.942147] (agribot_perception) StdoutLine: {'line': b'running build_ext\n'}
+[10.942295] (agribot_perception) StdoutLine: {'line': b'Creating /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/lib/python3.10/site-packages/agribot-perception.egg-link (link to .)\n'}
+[10.945877] (agribot_perception) StdoutLine: {'line': b'Installing crop_monitor_node script to /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/lib/agribot_perception\n'}
+[10.946192] (agribot_perception) StdoutLine: {'line': b'Installing vision_navigator_node script to /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/lib/agribot_perception\n'}
+[10.946382] (agribot_perception) StdoutLine: {'line': b'\n'}
+[10.947404] (agribot_perception) StdoutLine: {'line': b'Installed /home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception\n'}
+[10.948217] (agribot_perception) StdoutLine: {'line': b'running symlink_data\n'}
+[10.961231] (-) TimerEvent: {}
+[11.067708] (-) TimerEvent: {}
+[11.113558] (agribot_perception) CommandEnded: {'returncode': 0}
+[11.186888] (-) TimerEvent: {}
+[11.312290] (-) TimerEvent: {}
+[11.396466] (agribot_perception) JobEnded: {'identifier': 'agribot_perception', 'rc': 0}
+[11.414915] (-) TimerEvent: {}
+[11.415141] (-) EventReactorShutdown: {}

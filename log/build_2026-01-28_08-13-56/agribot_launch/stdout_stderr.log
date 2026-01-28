@@ -1,0 +1,40 @@
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_launch
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/launch/base.launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/launch/camera_umd.launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/launch/demo.launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/launch/demo.launch.py
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/launch/drive.launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/launch/drive_base.launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/launch/emlid_gps.launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/launch/gps.launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/launch/imu.launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/launch/localization.launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/launch/openni_1.launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/launch/openni_2.launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/launch/px4flow.launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/launch/sensors.launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/launch/servo.launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/launch/test_localization.launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/launch/xsens_driver.launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/launch/zed.launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/ament_index/resource_index/package_run_dependencies/agribot_launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/ament_index/resource_index/parent_prefix_path/agribot_launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/environment/ament_prefix_path.sh
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/environment/ament_prefix_path.dsv
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/environment/path.sh
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/environment/path.dsv
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/local_setup.bash
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/local_setup.sh
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/local_setup.zsh
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/local_setup.dsv
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/package.dsv
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/ament_index/resource_index/packages/agribot_launch
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/cmake/agribot_launchConfig.cmake
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/cmake/agribot_launchConfig-version.cmake
+-- Symlinking: /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_launch/share/agribot_launch/package.xml

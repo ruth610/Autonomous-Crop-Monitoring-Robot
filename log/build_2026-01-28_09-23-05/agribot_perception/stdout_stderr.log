@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing agribot_perception.egg-info/PKG-INFO
+writing dependency_links to agribot_perception.egg-info/dependency_links.txt
+writing entry points to agribot_perception.egg-info/entry_points.txt
+writing requirements to agribot_perception.egg-info/requires.txt
+writing top-level names to agribot_perception.egg-info/top_level.txt
+reading manifest file 'agribot_perception.egg-info/SOURCES.txt'
+writing manifest file 'agribot_perception.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/lib/python3.10/site-packages/agribot-perception.egg-link (link to .)
+Installing crop_monitor_node script to /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/lib/agribot_perception
+
+Installed /home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception
+running symlink_data

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_joystick/agribot_joystick" "TARGETS" "agribot_joystick" "DESTINATION" "lib/agribot_joystick")

@@ -1,0 +1,24 @@
+[1.324s] Invoking command in '/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception': PYTHONPATH=/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception/build --no-deps symlink_data
+[1.922s] running develop
+[2.421s] running egg_info
+[2.421s] creating agribot_perception.egg-info
+[2.421s] writing agribot_perception.egg-info/PKG-INFO
+[2.422s] writing dependency_links to agribot_perception.egg-info/dependency_links.txt
+[2.422s] writing entry points to agribot_perception.egg-info/entry_points.txt
+[2.422s] writing requirements to agribot_perception.egg-info/requires.txt
+[2.422s] writing top-level names to agribot_perception.egg-info/top_level.txt
+[2.422s] writing manifest file 'agribot_perception.egg-info/SOURCES.txt'
+[2.425s] reading manifest file 'agribot_perception.egg-info/SOURCES.txt'
+[2.426s] writing manifest file 'agribot_perception.egg-info/SOURCES.txt'
+[2.427s] running build_ext
+[2.428s] Creating /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/lib/python3.10/site-packages/agribot-perception.egg-link (link to .)
+[2.429s] Installing crop_monitor_node script to /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/lib/agribot_perception
+[2.429s] 
+[2.429s] Installed /home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception
+[2.430s] running symlink_data
+[2.430s] creating /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/share/ament_index
+[2.430s] creating /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/share/ament_index/resource_index
+[2.430s] creating /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/share/ament_index/resource_index/packages
+[2.430s] symbolically linking /home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception/resource/agribot_perception -> /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/share/ament_index/resource_index/packages
+[2.430s] symbolically linking /home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception/package.xml -> /home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/share/agribot_perception
+[2.478s] Invoked command in '/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception' returned '0': PYTHONPATH=/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception/build --no-deps symlink_data

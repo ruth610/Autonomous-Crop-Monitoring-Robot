@@ -1,0 +1,279 @@
+[0.219s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'agribot_perception', '--symlink-install']
+[0.219s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['agribot_perception'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7b635428bcd0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7b635428b5b0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7b635428b5b0>>, mixin_verb=('build',))
+[0.652s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.652s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.652s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.652s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.653s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.653s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.653s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/rutha/Projects/class_projects/robotics_final/agribot'
+[0.653s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.653s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.653s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.653s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.653s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.653s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.654s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.654s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.654s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.680s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.680s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.680s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.680s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.680s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.680s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_control) by extensions ['ignore', 'ignore_ament_install']
+[0.681s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_control) by extension 'ignore'
+[0.681s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_control) by extension 'ignore_ament_install'
+[0.681s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_control) by extensions ['colcon_pkg']
+[0.681s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_control) by extension 'colcon_pkg'
+[0.681s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_control) by extensions ['colcon_meta']
+[0.681s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_control) by extension 'colcon_meta'
+[0.681s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_control) by extensions ['ros']
+[0.681s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_control) by extension 'ros'
+[0.685s] DEBUG:colcon.colcon_core.package_identification:Package 'agribot_control' with type 'ros.ament_cmake' and name 'agribot_control'
+[0.685s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_croprow_generator) by extensions ['ignore', 'ignore_ament_install']
+[0.685s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_croprow_generator) by extension 'ignore'
+[0.685s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_croprow_generator) by extension 'ignore_ament_install'
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_croprow_generator) by extensions ['colcon_pkg']
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_croprow_generator) by extension 'colcon_pkg'
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_croprow_generator) by extensions ['colcon_meta']
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_croprow_generator) by extension 'colcon_meta'
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_croprow_generator) by extensions ['ros']
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_croprow_generator) by extension 'ros'
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_croprow_generator) by extensions ['cmake', 'python']
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_croprow_generator) by extension 'cmake'
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_croprow_generator) by extension 'python'
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_croprow_generator) by extensions ['python_setup_py']
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_croprow_generator) by extension 'python_setup_py'
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_description) by extension 'ignore'
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_description) by extension 'ignore_ament_install'
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_description) by extensions ['colcon_pkg']
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_description) by extension 'colcon_pkg'
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_description) by extensions ['colcon_meta']
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_description) by extension 'colcon_meta'
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_description) by extensions ['ros']
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_description) by extension 'ros'
+[0.687s] DEBUG:colcon.colcon_core.package_identification:Package 'agribot_description' with type 'ros.ament_cmake' and name 'agribot_description'
+[0.688s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.688s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_gazebo) by extension 'ignore'
+[0.688s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_gazebo) by extension 'ignore_ament_install'
+[0.688s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_gazebo) by extensions ['colcon_pkg']
+[0.688s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_gazebo) by extension 'colcon_pkg'
+[0.688s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_gazebo) by extensions ['colcon_meta']
+[0.688s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_gazebo) by extension 'colcon_meta'
+[0.688s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_gazebo) by extensions ['ros']
+[0.688s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_gazebo) by extension 'ros'
+[0.689s] DEBUG:colcon.colcon_core.package_identification:Package 'agribot_gazebo' with type 'ros.ament_cmake' and name 'agribot_gazebo'
+[0.689s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu) by extensions ['ignore', 'ignore_ament_install']
+[0.689s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu) by extension 'ignore'
+[0.689s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu) by extension 'ignore_ament_install'
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu) by extensions ['colcon_pkg']
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu) by extension 'colcon_pkg'
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu) by extensions ['colcon_meta']
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu) by extension 'colcon_meta'
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu) by extensions ['ros']
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu) by extension 'ros'
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu) by extensions ['cmake', 'python']
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu) by extension 'cmake'
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu) by extension 'python'
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu) by extensions ['python_setup_py']
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu) by extension 'python_setup_py'
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu/agribot_imu) by extensions ['ignore', 'ignore_ament_install']
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu/agribot_imu) by extension 'ignore'
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu/agribot_imu) by extension 'ignore_ament_install'
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu/agribot_imu) by extensions ['colcon_pkg']
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu/agribot_imu) by extension 'colcon_pkg'
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu/agribot_imu) by extensions ['colcon_meta']
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu/agribot_imu) by extension 'colcon_meta'
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu/agribot_imu) by extensions ['ros']
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu/agribot_imu) by extension 'ros'
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu/agribot_imu) by extensions ['cmake', 'python']
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu/agribot_imu) by extension 'cmake'
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu/agribot_imu) by extension 'python'
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu/agribot_imu) by extensions ['python_setup_py']
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_imu/agribot_imu) by extension 'python_setup_py'
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_joystick) by extensions ['ignore', 'ignore_ament_install']
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_joystick) by extension 'ignore'
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_joystick) by extension 'ignore_ament_install'
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_joystick) by extensions ['colcon_pkg']
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_joystick) by extension 'colcon_pkg'
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_joystick) by extensions ['colcon_meta']
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_joystick) by extension 'colcon_meta'
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_joystick) by extensions ['ros']
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_joystick) by extension 'ros'
+[0.694s] DEBUG:colcon.colcon_core.package_identification:Package 'agribot_joystick' with type 'ros.ament_cmake' and name 'agribot_joystick'
+[0.694s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_launch) by extensions ['ignore', 'ignore_ament_install']
+[0.694s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_launch) by extension 'ignore'
+[0.694s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_launch) by extension 'ignore_ament_install'
+[0.694s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_launch) by extensions ['colcon_pkg']
+[0.694s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_launch) by extension 'colcon_pkg'
+[0.694s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_launch) by extensions ['colcon_meta']
+[0.694s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_launch) by extension 'colcon_meta'
+[0.694s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_launch) by extensions ['ros']
+[0.694s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_launch) by extension 'ros'
+[0.695s] DEBUG:colcon.colcon_core.package_identification:Package 'agribot_launch' with type 'ros.ament_cmake' and name 'agribot_launch'
+[0.695s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_local_planner) by extensions ['ignore', 'ignore_ament_install']
+[0.695s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_local_planner) by extension 'ignore'
+[0.695s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_local_planner) ignored
+[0.696s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.696s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_navigation) by extension 'ignore'
+[0.696s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_navigation) ignored
+[0.696s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_perception) by extensions ['ignore', 'ignore_ament_install']
+[0.696s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_perception) by extension 'ignore'
+[0.696s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_perception) by extension 'ignore_ament_install'
+[0.696s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_perception) by extensions ['colcon_pkg']
+[0.696s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_perception) by extension 'colcon_pkg'
+[0.696s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_perception) by extensions ['colcon_meta']
+[0.697s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_perception) by extension 'colcon_meta'
+[0.697s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_perception) by extensions ['ros']
+[0.697s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_perception) by extension 'ros'
+[0.698s] DEBUG:colcon.colcon_core.package_identification:Package 'agribot_perception' with type 'ros.ament_python' and name 'agribot_perception'
+[0.698s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_servo) by extensions ['ignore', 'ignore_ament_install']
+[0.699s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_servo) by extension 'ignore'
+[0.699s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_servo) by extension 'ignore_ament_install'
+[0.699s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_servo) by extensions ['colcon_pkg']
+[0.699s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_servo) by extension 'colcon_pkg'
+[0.699s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_servo) by extensions ['colcon_meta']
+[0.699s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_servo) by extension 'colcon_meta'
+[0.699s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_servo) by extensions ['ros']
+[0.699s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_servo) by extension 'ros'
+[0.699s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_servo) by extensions ['cmake', 'python']
+[0.699s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_servo) by extension 'cmake'
+[0.700s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_servo) by extension 'python'
+[0.700s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_servo) by extensions ['python_setup_py']
+[0.700s] Level 1:colcon.colcon_core.package_identification:_identify(agribot_servo) by extension 'python_setup_py'
+[0.700s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.700s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.700s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.700s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extensions ['ignore', 'ignore_ament_install']
+[0.701s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extension 'ignore'
+[0.701s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extension 'ignore_ament_install'
+[0.701s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extensions ['colcon_pkg']
+[0.701s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extension 'colcon_pkg'
+[0.701s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extensions ['colcon_meta']
+[0.701s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extension 'colcon_meta'
+[0.701s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extensions ['ros']
+[0.701s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extension 'ros'
+[0.701s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extensions ['cmake', 'python']
+[0.702s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extension 'cmake'
+[0.702s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extension 'python'
+[0.702s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extensions ['python_setup_py']
+[0.702s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extension 'python_setup_py'
+[0.702s] Level 1:colcon.colcon_core.package_identification:_identify(doc/api) by extensions ['ignore', 'ignore_ament_install']
+[0.702s] Level 1:colcon.colcon_core.package_identification:_identify(doc/api) by extension 'ignore'
+[0.702s] Level 1:colcon.colcon_core.package_identification:_identify(doc/api) by extension 'ignore_ament_install'
+[0.702s] Level 1:colcon.colcon_core.package_identification:_identify(doc/api) by extensions ['colcon_pkg']
+[0.702s] Level 1:colcon.colcon_core.package_identification:_identify(doc/api) by extension 'colcon_pkg'
+[0.703s] Level 1:colcon.colcon_core.package_identification:_identify(doc/api) by extensions ['colcon_meta']
+[0.703s] Level 1:colcon.colcon_core.package_identification:_identify(doc/api) by extension 'colcon_meta'
+[0.703s] Level 1:colcon.colcon_core.package_identification:_identify(doc/api) by extensions ['ros']
+[0.703s] Level 1:colcon.colcon_core.package_identification:_identify(doc/api) by extension 'ros'
+[0.703s] Level 1:colcon.colcon_core.package_identification:_identify(doc/api) by extensions ['cmake', 'python']
+[0.703s] Level 1:colcon.colcon_core.package_identification:_identify(doc/api) by extension 'cmake'
+[0.703s] Level 1:colcon.colcon_core.package_identification:_identify(doc/api) by extension 'python'
+[0.703s] Level 1:colcon.colcon_core.package_identification:_identify(doc/api) by extensions ['python_setup_py']
+[0.703s] Level 1:colcon.colcon_core.package_identification:_identify(doc/api) by extension 'python_setup_py'
+[0.704s] Level 1:colcon.colcon_core.package_identification:_identify(doc/images) by extensions ['ignore', 'ignore_ament_install']
+[0.704s] Level 1:colcon.colcon_core.package_identification:_identify(doc/images) by extension 'ignore'
+[0.704s] Level 1:colcon.colcon_core.package_identification:_identify(doc/images) by extension 'ignore_ament_install'
+[0.704s] Level 1:colcon.colcon_core.package_identification:_identify(doc/images) by extensions ['colcon_pkg']
+[0.704s] Level 1:colcon.colcon_core.package_identification:_identify(doc/images) by extension 'colcon_pkg'
+[0.704s] Level 1:colcon.colcon_core.package_identification:_identify(doc/images) by extensions ['colcon_meta']
+[0.704s] Level 1:colcon.colcon_core.package_identification:_identify(doc/images) by extension 'colcon_meta'
+[0.704s] Level 1:colcon.colcon_core.package_identification:_identify(doc/images) by extensions ['ros']
+[0.704s] Level 1:colcon.colcon_core.package_identification:_identify(doc/images) by extension 'ros'
+[0.704s] Level 1:colcon.colcon_core.package_identification:_identify(doc/images) by extensions ['cmake', 'python']
+[0.704s] Level 1:colcon.colcon_core.package_identification:_identify(doc/images) by extension 'cmake'
+[0.705s] Level 1:colcon.colcon_core.package_identification:_identify(doc/images) by extension 'python'
+[0.705s] Level 1:colcon.colcon_core.package_identification:_identify(doc/images) by extensions ['python_setup_py']
+[0.705s] Level 1:colcon.colcon_core.package_identification:_identify(doc/images) by extension 'python_setup_py'
+[0.705s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.705s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.705s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.705s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.706s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.706s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.706s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.706s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.706s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.706s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.706s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.742s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'agribot_control' in 'agribot_control'
+[0.742s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'agribot_description' in 'agribot_description'
+[0.742s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'agribot_joystick' in 'agribot_joystick'
+[0.742s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'agribot_gazebo' in 'agribot_gazebo'
+[0.742s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'agribot_launch' in 'agribot_launch'
+[0.743s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.743s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.750s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 5 installed packages in /home/rutha/Projects/class_projects/robotics_final/agribot/install
+[0.751s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 16 installed packages in /home/rutha/ros2_ws/install
+[0.752s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/rutha/ros2_ws/src/install
+[0.753s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/rutha/ros2_ws/task/catkin_ws/install
+[0.757s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 416 installed packages in /opt/ros/humble
+[0.762s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.859s] Level 5:colcon.colcon_core.verb:set package 'agribot_perception' build argument 'cmake_args' from command line to 'None'
+[0.860s] Level 5:colcon.colcon_core.verb:set package 'agribot_perception' build argument 'cmake_target' from command line to 'None'
+[0.860s] Level 5:colcon.colcon_core.verb:set package 'agribot_perception' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.860s] Level 5:colcon.colcon_core.verb:set package 'agribot_perception' build argument 'cmake_clean_cache' from command line to 'False'
+[0.860s] Level 5:colcon.colcon_core.verb:set package 'agribot_perception' build argument 'cmake_clean_first' from command line to 'False'
+[0.860s] Level 5:colcon.colcon_core.verb:set package 'agribot_perception' build argument 'cmake_force_configure' from command line to 'False'
+[0.860s] Level 5:colcon.colcon_core.verb:set package 'agribot_perception' build argument 'ament_cmake_args' from command line to 'None'
+[0.860s] Level 5:colcon.colcon_core.verb:set package 'agribot_perception' build argument 'catkin_cmake_args' from command line to 'None'
+[0.860s] Level 5:colcon.colcon_core.verb:set package 'agribot_perception' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.860s] DEBUG:colcon.colcon_core.verb:Building package 'agribot_perception' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception', 'merge_install': False, 'path': '/home/rutha/Projects/class_projects/robotics_final/agribot/agribot_perception', 'symlink_install': True, 'test_result_base': None}
+[0.860s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.862s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.862s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/rutha/Projects/class_projects/robotics_final/agribot/agribot_perception' with build type 'ament_python'
+[0.863s] Level 1:colcon.colcon_core.shell:create_environment_hook('agribot_perception', 'ament_prefix_path')
+[0.868s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.869s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/share/agribot_perception/hook/ament_prefix_path.ps1'
+[0.870s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/share/agribot_perception/hook/ament_prefix_path.dsv'
+[0.871s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/share/agribot_perception/hook/ament_prefix_path.sh'
+[0.873s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.873s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.426s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/rutha/Projects/class_projects/robotics_final/agribot/agribot_perception'
+[1.427s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.427s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.187s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception': PYTHONPATH=/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception/build --no-deps symlink_data
+[3.339s] Level 1:colcon.colcon_core.shell:create_environment_hook('agribot_perception', 'pythonpath_develop')
+[3.340s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception/share/agribot_perception/hook/pythonpath_develop.ps1'
+[3.341s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception' returned '0': PYTHONPATH=/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception/build --no-deps symlink_data
+[3.342s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception/share/agribot_perception/hook/pythonpath_develop.dsv'
+[3.342s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_perception/share/agribot_perception/hook/pythonpath_develop.sh'
+[3.354s] Level 1:colcon.colcon_core.environment:checking '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception' for CMake module files
+[3.356s] Level 1:colcon.colcon_core.environment:checking '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception' for CMake config files
+[3.358s] Level 1:colcon.colcon_core.environment:checking '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/lib'
+[3.360s] Level 1:colcon.colcon_core.environment:checking '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/bin'
+[3.360s] Level 1:colcon.colcon_core.environment:checking '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/lib/pkgconfig/agribot_perception.pc'
+[3.360s] Level 1:colcon.colcon_core.environment:checking '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/lib/python3.10/site-packages'
+[3.361s] Level 1:colcon.colcon_core.shell:create_environment_hook('agribot_perception', 'pythonpath')
+[3.361s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/share/agribot_perception/hook/pythonpath.ps1'
+[3.362s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/share/agribot_perception/hook/pythonpath.dsv'
+[3.362s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/share/agribot_perception/hook/pythonpath.sh'
+[3.367s] Level 1:colcon.colcon_core.environment:checking '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/bin'
+[3.368s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(agribot_perception)
+[3.369s] INFO:colcon.colcon_core.shell:Creating package script '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/share/agribot_perception/package.ps1'
+[3.370s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/share/agribot_perception/package.dsv'
+[3.372s] INFO:colcon.colcon_core.shell:Creating package script '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/share/agribot_perception/package.sh'
+[3.373s] INFO:colcon.colcon_core.shell:Creating package script '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/share/agribot_perception/package.bash'
+[3.374s] INFO:colcon.colcon_core.shell:Creating package script '/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/share/agribot_perception/package.zsh'
+[3.376s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rutha/Projects/class_projects/robotics_final/agribot/install/agribot_perception/share/colcon-core/packages/agribot_perception)
+[3.377s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[3.377s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[3.378s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[3.378s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[3.389s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[3.389s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[3.389s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[3.406s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[3.407s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rutha/Projects/class_projects/robotics_final/agribot/install/local_setup.ps1'
+[3.411s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rutha/Projects/class_projects/robotics_final/agribot/install/_local_setup_util_ps1.py'
+[3.418s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rutha/Projects/class_projects/robotics_final/agribot/install/setup.ps1'
+[3.423s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rutha/Projects/class_projects/robotics_final/agribot/install/local_setup.sh'
+[3.426s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rutha/Projects/class_projects/robotics_final/agribot/install/_local_setup_util_sh.py'
+[3.427s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rutha/Projects/class_projects/robotics_final/agribot/install/setup.sh'
+[3.431s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rutha/Projects/class_projects/robotics_final/agribot/install/local_setup.bash'
+[3.432s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rutha/Projects/class_projects/robotics_final/agribot/install/setup.bash'
+[3.436s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rutha/Projects/class_projects/robotics_final/agribot/install/local_setup.zsh'
+[3.437s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rutha/Projects/class_projects/robotics_final/agribot/install/setup.zsh'

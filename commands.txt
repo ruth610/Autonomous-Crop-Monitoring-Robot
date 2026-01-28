@@ -1,0 +1,41 @@
+# Agribot Project Commands
+
+### 1. Build the Workspace
+Run this once to compile the project and setup the environment.
+```bash
+colcon build --packages-select agribot_perception agribot_gazebo --symlink-install
+source install/setup.bash
+```
+
+### 2. Launch the Simulation environment
+This opens Gazebo, spawns the farm world, and the robot (Agribot).
+```bash
+source install/setup.bash
+ros2 launch agribot_launch demo.launch.py gui:=true
+```
+
+### 3. Run the Robot (Autonomous Mode)
+This Command starts:
+1. **Vision Navigator:** Moves the robot down the row, avoiding obstacles.
+2. **Crop Monitor:** Analyzes the camera feed to detect plant health (Green vs Dry).
+
+```bash
+source install/setup.bash
+# Run the Navigator in the background (&) and the Monitor in the foreground
+ros2 run agribot_perception vision_navigator_node & ros2 run agribot_perception crop_monitor_node
+```
+
+### 4. Optional: Monitor Data output
+Open a new terminal to see the decision data being published.
+```bash
+source install/setup.bash
+ros2 topic echo /agribot/crop_health
+```
+
+### 5. Optional: View Robot Camera "Brain"
+See what the robot is thinking (Red/Green tracking lines).
+```bash
+source install/setup.bash
+ros2 run rqt_image_view rqt_image_view
+```
+*Select `/agribot/vision_nav/debug` or `/agribot/crop_monitor/debug` in the dropdown.*

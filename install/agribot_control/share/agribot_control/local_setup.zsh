@@ -1,0 +1,1 @@
+/home/rutha/Projects/class_projects/robotics_final/agribot/build/agribot_control/ament_cmake_environment_hooks/local_setup.zsh
